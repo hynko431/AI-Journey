@@ -1,0 +1,17 @@
+langchain_openai
+langchain
+python-dotenv
+langchain_community
+langchain_core
+streamlit
+langchain_anthropic
+langchain_chroma
+langchain-classic # to use chains
+mysql-connector-python
+validators
+youtube-transcript-api==0.6.3
+pytube # Youtube summarization
+unstructured # Unstructured URL
+numexpr # For numerical expression
+langchain_huggingface
+huggingface_hub
