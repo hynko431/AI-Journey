@@ -1,0 +1,35 @@
+langchain
+python-dotenv
+ipykernel
+langchain-openai
+voyageai # alternative for langchain-openai
+langchain-voyageai
+langchain_community # or langchain-community
+pypdf
+bs4 # WebSCaping
+arxiv
+pymupdf
+wikipedia
+langchain-text-splitters
+langchain-openai
+langchain_chroma # new version of langchain
+chromadb # VectorDB
+sentence-transformers # For HuggingFace embeddings
+langchain-ollama # For newer versions
+langchain_huggingface
+faiss-cpu # VectorDB
+streamlit # Front-end
+langchain_groq # Open-Source Contribution by Groq
+fastapi # From here for langServe - fastapi==0.115.5
+uvicorn #  Use the Stable versions uvicorn==0.32.0
+pydantic == 2.9.2
+starlette # or fastapi[all] it simply installs - fastapi, uvicorn, starlette
+langserve[all]
+google-generativeai # 1 Top free tier embeddings
+langchain_google_genai
+jinaai # cloud top 2 embedding model with 1 million tokens
+nomic # 86.2% accuracy embedding model
+einops # remove not necessary
+ddgs # Custom Validator --> Search Engine
+mysql-connector-python
+SQLAlchemy
